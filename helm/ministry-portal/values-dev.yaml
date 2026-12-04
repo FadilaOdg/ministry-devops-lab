@@ -1,0 +1,20 @@
+replicaCount: 1
+
+image:
+  repository: ministry-portal
+  tag: ci
+  pullPolicy: Never
+
+resources:
+  requests:
+    cpu: "50m"
+    memory: "64Mi"
+  limits:
+    cpu: "250m"
+    memory: "128Mi"
+
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 8000
+
