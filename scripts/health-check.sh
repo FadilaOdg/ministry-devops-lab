@@ -2,7 +2,7 @@
 
 set -u
 
-SERVICE_URL="${1:-http://127.0.0.1:8080/health}"
+SERVICE_URL="${1:-http://127.0.0.1:8081/health}"
 
 echo "Checking: $SERVICE_URL"
 
